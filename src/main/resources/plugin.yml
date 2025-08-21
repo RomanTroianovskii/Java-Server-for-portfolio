@@ -1,0 +1,13 @@
+name: MiniServer
+
+version: 1.0
+
+main: org.example.Main
+
+api-version: 1.21
+
+commands:
+
+  hello:
+
+    description: Скажет привет игроку
